@@ -1,0 +1,290 @@
+{
+  "lessons": [
+    {
+      "id": "lesson_1796635039540_uyxre",
+      "videoId": "N3AkSS5hXMA",
+      "title": "What Is React (React js) & Why Is It So Popular?",
+      "videoUrl": "https://www.youtube.com/watch?v=N3AkSS5hXMA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/N3AkSS5hXMA/hqdefault.jpg",
+      "duration": 14,
+      "sourcePlatform": "youtube",
+      "transcript": [
+        {
+          "id": "grp_1",
+          "startTime": 10,
+          "endTime": 30,
+          "text": "react is a JavaScript library for building fast and interactive user interfaces it was developed at Facebook in 2011 and currently it's the most popular javascript library for building user interfaces as you can see on google trends react is dominating the space of libraries and frameworks for building user interfaces the other two players here are angular and view so if you want"
+        },
+        {
+          "id": "grp_2",
+          "startTime": 40,
+          "endTime": 60,
+          "text": "to expand your job opportunities as a front-end developer you should have react on your resume at the heart of all react applications are components a component is essentially a piece of the user interface so when building applications with react we build a bunch of independent isolated and reusable components and then compose them to build complex user interfaces every react application has at least one component which we refer to as the root"
+        },
+        {
+          "id": "grp_3",
+          "startTime": 70,
+          "endTime": 90,
+          "text": "component this component represents the internal application and contains other child components so every react application is essentially a tree of components if you have worked with angular 2 or higher it should sound familiar here is an example let's imagine we want to build an application like Twitter we can split this page into components like navbar profile trends and feet here's a"
+        },
+        {
+          "id": "grp_4",
+          "startTime": 100,
+          "endTime": 120,
+          "text": "representation of these components in a tree so audit elf we have app and below that we have navbar profile trends and feet now feet includes several tweet components each tweet component can include a light component which we can reuse on other pages or even in different applications so as you see each component is a piece of UI we can"
+        },
+        {
+          "id": "grp_5",
+          "startTime": 130,
+          "endTime": 150,
+          "text": "build these components in isolation and then put them together to build complex UIs in terms of implementation a component is typically implemented as a JavaScript class that has some state and render method the state here is the data that we want to display when the component is rendered and the render method as you can tell is responsible for describing what the UI should look"
+        },
+        {
+          "id": "grp_6",
+          "startTime": 160,
+          "endTime": 180,
+          "text": "like the output of this render method is a react element which is a simple plain JavaScript object that maps to a Dom element it's not a real Dom element is just a plain JavaScript object that represents that Dom element in memory so react keeps a lightweight representation of the Dom in memory which were referred to as the virtual Dom unlike the browser"
+        },
+        {
+          "id": "grp_7",
+          "startTime": 190,
+          "endTime": 210,
+          "text": "or the real Dom this virtual DOM is cheap to create when we change the state of a component we get a new react element react will then compare this element and his children with the previous one it figures out what is changed and then it will update a part of the real Dom to keep it in sync with the virtual Dom so that means when"
+        },
+        {
+          "id": "grp_8",
+          "startTime": 220,
+          "endTime": 240,
+          "text": "building applications we react unlike vanilla JavaScript or jQuery we no longer have to work with the Dom API in browsers in other words we no longer have to write code in query and manipulate the Dom or attached event handlers to Dom elements we simply change the state of our components and react will automatically update the Dom"
+        },
+        {
+          "id": "grp_9",
+          "startTime": 250,
+          "endTime": 270,
+          "text": "to match that state and that's exactly why this library is called react because when the state changes react essentially reacts to the state change and updates the dumb one of the questions that I often get is react or angular well both react and angular are similar in terms of their component based architecture however angular is a framework or a"
+        },
+        {
+          "id": "grp_10",
+          "startTime": 280,
+          "endTime": 300,
+          "text": "complete solution while react is a library it only takes care of rendering the view and making sure that the view is in sync with the state let's all react does nothing less nothing more for this very reason react has a very small API to learn so when building applications with react we need to use other libraries for things like routing"
+        },
+        {
+          "id": "grp_11",
+          "startTime": 310,
+          "endTime": 330,
+          "text": "or calling HTTP services and so on but this is not necessarily a bad thing because you get to choose the libraries that you prefer as opposed to being fixed with what angular gives you which often breaks from one version to another so that's all about react next we're going to set up our development environment"
+        }
+      ],
+      "notes": {
+        "lessonOverview": "This lesson overview covers React, a JavaScript library for building user interfaces, its popularity, component-based architecture, virtual DOM, and its comparison with traditional DOM manipulation. It also discusses React's role as a library versus a framework, state management, and its advantages over Angular.",
+        "mainTopics": [
+          "React Overview",
+          "Component-Based Architecture",
+          "Virtual DOM",
+          "Comparison with Traditional DOM Manipulation",
+          "React as a Library",
+          "State Management",
+          "Comparison with Angular"
+        ],
+        "notes": [
+          {
+            "id": "note_1796635050967_0_7y35",
+            "heading": "React Overview",
+            "content": "React is a JavaScript library for building fast and interactive user interfaces. It was developed at Facebook in 2011 and is currently the most popular JavaScript library for building user interfaces. It dominates the space of libraries and frameworks for building user interfaces, with Angular and Vue.js as the other major players.",
+            "timestamp": 10,
+            "noteType": "concept"
+          },
+          {
+            "id": "note_1796635050967_2_0xvx",
+            "heading": "Component-Based Architecture",
+            "content": "React applications are built using components, which are independent, isolated, and reusable pieces of the user interface. Each component represents a part of the application and can contain other child components. A React application is essentially a tree of components. For example, in a Twitter-like application, the page can be split into components such as navbar, profile, trends, and feet. Each component is a piece of UI that can be reused across different applications.",
+            "timestamp": 270,
+            "noteType": "concept"
+          },
+          {
+            "id": "note_1796635050967_4_rc1f",
+            "heading": "Virtual DOM",
+            "content": "A component is typically implemented as a JavaScript class that has state and a render method. The state is the data that the component displays, and the render method describes the UI output. The render method produces a React element, which is a simple plain JavaScript object that maps to a DOM element. The virtual DOM is a lightweight representation of the DOM in memory. When the state of a component changes, React creates a new React element and compares it with the previous one to determine what has changed. It then updates the real DOM to keep it in sync with the virtual DOM. This makes React efficient and avoids direct manipulation of the real DOM.",
+            "timestamp": 270,
+            "noteType": "explanation"
+          },
+          {
+            "id": "note_1796635050967_6_50i7",
+            "heading": "Comparison with Traditional DOM Manipulation",
+            "content": "Unlike traditional JavaScript or jQuery, React does not require developers to work with the DOM API in browsers. Instead, developers simply change the state of their components, and React automatically updates the DOM to match the state. This makes React more efficient and easier to use compared to traditional DOM manipulation.",
+            "timestamp": 270,
+            "noteType": "takeaway"
+          },
+          {
+            "id": "note_1796635050967_8_bzdd",
+            "heading": "Why React is Popular",
+            "content": "React is popular due to its component-based architecture, virtual DOM, and ability to build fast and interactive user interfaces. It allows developers to build reusable components and manage state efficiently, making it a preferred choice for front-end development.",
+            "timestamp": 270,
+            "noteType": "takeaway"
+          },
+          {
+            "id": "note_1796635054229_5_d724",
+            "heading": "React as a Library",
+            "content": "React is a library that focuses solely on rendering the view and keeping the view in sync with the state. It does not include full functionality like routing or HTTP services, which are handled by other libraries. This makes React more flexible and allows developers to choose the best tools for their projects.",
+            "timestamp": 330,
+            "noteType": "concept"
+          },
+          {
+            "id": "note_1796635054229_7_8o1c",
+            "heading": "State Management",
+            "content": "React manages state through components, and when the state changes, React automatically updates the UI to reflect the new state. This is why React is often referred to as a 'reactive' library, as it responds to state changes and updates the UI accordingly.",
+            "timestamp": 330,
+            "noteType": "concept"
+          },
+          {
+            "id": "note_1796635054229_9_3ibf",
+            "heading": "Comparison with Angular",
+            "content": "While Angular is a full-fledged framework that provides a complete solution, React is a library that allows developers to use other libraries for routing, HTTP services, and more. This flexibility is a key advantage of React over Angular, as it gives developers more control over their tooling and choice of libraries.",
+            "timestamp": 330,
+            "noteType": "explanation"
+          }
+        ],
+        "revisionSummary": "- React is a JavaScript library for building user interfaces\n- It uses a component-based architecture and a virtual DOM for efficient updates\n- It is popular due to its flexibility, ease of use, and performance\n- React differs from traditional DOM manipulation through its virtual DOM\n- It offers better flexibility and choice of libraries compared to Angular"
+      },
+      "summary": "This lesson overview covers React, a JavaScript library for building user interfaces, its popularity, component-based architecture, virtual DOM, and its comparison with traditional DOM manipulation. It also discusses React's role as a library versus a framework, state management, and its advantages over Angular.",
+      "createdAt": "2026-12-07T09:17:19.540Z",
+      "updatedAt": "2026-12-07T09:17:35.507Z",
+      "status": "completed"
+    }
+  ],
+  "quizzes": {
+    "lesson_1796635039540_uyxre": [
+      {
+        "id": "quiz_lesson_1796635039540_uyxre_1_1796635618950",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "question": "What is React?",
+        "options": [
+          "A full-fledged framework for building user interfaces",
+          "A JavaScript library for building fast and interactive user interfaces",
+          "A tool for managing state in web applications",
+          "A programming language for building web applications"
+        ],
+        "correctAnswer": "A JavaScript library for building fast and interactive user interfaces",
+        "explanation": "React is a JavaScript library developed by Facebook for building user interfaces. It is not a full-fledged framework but focuses on rendering the view and keeping the view in sync with the state."
+      },
+      {
+        "id": "quiz_lesson_1796635039540_uyxre_2_1796635618950",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "question": "What makes React popular?",
+        "options": [
+          "It is a full-fledged framework",
+          "It allows developers to build reusable components and manage state efficiently",
+          "It requires direct manipulation of the DOM",
+          "It is slower than traditional JavaScript"
+        ],
+        "correctAnswer": "It allows developers to build reusable components and manage state efficiently",
+        "explanation": "React's component-based architecture, virtual DOM, and ability to build fast and interactive user interfaces make it popular among developers."
+      },
+      {
+        "id": "quiz_lesson_1796635039540_uyxre_3_1796635618950",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "question": "How does React handle state changes?",
+        "options": [
+          "It directly manipulates the DOM to reflect state changes",
+          "It automatically updates the DOM when the state changes",
+          "It requires developers to manually update the DOM",
+          "It only updates the state when the component is re-rendered"
+        ],
+        "correctAnswer": "It automatically updates the DOM when the state changes",
+        "explanation": "React uses a virtual DOM to track state changes and updates the real DOM efficiently, avoiding direct manipulation of the DOM."
+      },
+      {
+        "id": "quiz_lesson_1796635039540_uyxre_4_1796635618950",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "question": "What is the main advantage of React over Angular?",
+        "options": [
+          "React is a full-fledged framework with built-in routing and HTTP services",
+          "React is a lightweight library that allows developers to use other libraries for routing and HTTP services",
+          "Angular is more flexible and allows more control over tooling and libraries",
+          "Angular is better suited for building large-scale applications"
+        ],
+        "correctAnswer": "React is a lightweight library that allows developers to use other libraries for routing and HTTP services",
+        "explanation": "React is more flexible than Angular because it allows developers to use other libraries for routing, HTTP services, and more, giving more control over their tooling and choice of libraries."
+      },
+      {
+        "id": "quiz_lesson_1796635039540_uyxre_5_1796635618950",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "question": "What is the purpose of the virtual DOM in React?",
+        "options": [
+          "To provide a lightweight representation of the DOM in memory",
+          "To allow direct manipulation of the DOM",
+          "To improve performance by reducing direct DOM manipulation",
+          "To replace the DOM entirely in memory"
+        ],
+        "correctAnswer": "To improve performance by reducing direct DOM manipulation",
+        "explanation": "The virtual DOM is a lightweight representation of the DOM in memory. When the state of a component changes, React creates a new React element and compares it with the previous one to determine what has changed, then updates the real DOM efficiently."
+      }
+    ]
+  },
+  "tutorMessages": {
+    "lesson_1796635039540_uyxre": [
+      {
+        "id": "msg_u_1796635519536",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "user",
+        "content": "Give me a practical example from the lesson.",
+        "createdAt": "2026-12-07T09:25:19.536Z"
+      },
+      {
+        "id": "msg_a_1796635519537",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "assistant",
+        "content": "A practical example from the lesson is the **Twitter-like application** discussed in the transcript. Here's how it works:\n\n- **Components**: The application is split into components like `navbar`, `profile`, `trends`, and `feet`. Each of these components is a reusable piece of the UI.\n- **State Management**: The `profile` component, for example, has state that represents the user's information. When the user updates their profile, the state changes, and React automatically updates the DOM without directly manipulating the real DOM.\n- **Virtual DOM**: When the `profile` component's state changes (e.g., the user updates their name), React creates a new React element and compares it with the previous one. It then updates the real DOM to reflect the new state, ensuring efficiency and avoiding direct DOM manipulation.\n\nThis example illustrates how React's component-based architecture and virtual DOM work together to build fast, interactive user interfaces.",
+        "createdAt": "2026-12-07T09:25:19.536Z"
+      },
+      {
+        "id": "msg_u_1796635578876",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "user",
+        "content": "hi",
+        "createdAt": "2026-12-07T09:26:18.876Z"
+      },
+      {
+        "id": "msg_a_1796635578877",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "assistant",
+        "content": "Hello! I'm LearnMate AI, here to help with your learning. If you have any questions about React or need assistance with something related to it, feel free to ask! 😊",
+        "createdAt": "2026-12-07T09:26:18.876Z"
+      },
+      {
+        "id": "msg_u_1796635590364",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "user",
+        "content": "can u code",
+        "createdAt": "2026-12-07T09:26:30.364Z"
+      },
+      {
+        "id": "msg_a_1796635590365",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "assistant",
+        "content": "I'm unable to write code here, but I can explain how to create a simple React component or demonstrate a basic React application. Let me walk you through a simple example:\n\n### Simple React Component (Using JSX)\n\njsx\n// File: App.js\nimport React from 'react';\n\nfunction App() {\n  const [darkMode, setDarkMode] = React.useState(false);\n\n  return (\n    <div className={darkMode ? 'dark' : ''}>\n      <h1>Hello, React!</h1>\n      <button onClick={() => setDarkMode(!darkMode)}>\n        Toggle Dark Mode\n      </button>\n    </div>\n  );\n}\n\nexport default App;\n### Explanation:\n- **React Component**: This is a functional component that returns JSX.\n- **State Management**: The `darkMode` state is managed using `React.useState()`.\n- **Button Toggle**: Clicking the button toggles the `dark` class on the `div`, which changes the background color.\n\n### How to Run This:\n1. Save the above code in a file named `App.js`.\n2. Create a `public` folder in your project and save the file there.\n3. Open a terminal and run:\n   npm start\n   4. Open your browser and visit `http://localhost:3000` to see the component in action.\n\nLet me know if you'd like to see a more complex example or explain a specific part of React! 😊",
+        "createdAt": "2026-12-07T09:26:30.364Z"
+      },
+      {
+        "id": "msg_u_1796635719190",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "user",
+        "content": "What is the main concept explained in this lesson?",
+        "createdAt": "2026-12-07T09:28:39.190Z"
+      },
+      {
+        "id": "msg_a_1796635719191",
+        "lessonId": "lesson_1796635039540_uyxre",
+        "role": "assistant",
+        "content": "The main concept explained in this lesson is **React (React.js)**, a JavaScript library designed to build fast and interactive user interfaces. The lesson highlights several key ideas:\n\n1. **What is React**:  \n   - React is a **library** for building user interfaces, not a full-fledged framework.  \n   - It was developed at Facebook in 2011 and is now the most popular JavaScript library for building user interfaces.  \n   - It is **component-based**, meaning applications are built using reusable components.\n\n2. **Component-Based Architecture**:  \n   - Applications are built using **components** (e.g., `navbar`, `profile`, `trends`).  \n   - Components are **independent, isolated, and reusable**, and they form a **tree-like structure** of the UI.\n\n3. **Virtual DOM**:  \n   - React uses a **lightweight representation of the DOM** called the **virtual DOM**.  \n   - When the state of a component changes, React creates a new React element and compares it with the previous one to determine what has changed.  \n   - It then updates the **real DOM** to keep it in sync with the virtual DOM, making the application efficient.\n\n4. **Why React is Popular**:  \n   - It allows developers to **build reusable components** and manage **state efficiently**.  \n   - It **automatically updates the DOM** when the state changes, avoiding direct manipulation of the real DOM.  \n   - It is **efficient**, **fast**, and **easy to use**, making it a preferred choice for front-end development.\n\n5. **React as a Library vs. Framework**:  \n   - React is a **library** that focuses on **rendering the view** and keeping the view in sync with the state.  \n   - It does **not include full functionality** like routing or HTTP services, which are handled by other libraries (e.g., Angular or Vue.js).\n\nIn summary, the lesson emphasizes **React's component-based architecture, virtual DOM, and efficiency**, and explains why it is so popular in the JavaScript ecosystem.",
+        "createdAt": "2026-12-07T09:28:39.190Z"
+      }
+    ]
+  },
+  "settings": {
+    "ollamaBaseUrl": "http://127.0.0.1:11434",
+    "ollamaModel": "qwen3:1.7b",
+    "chunkMaxChars": 3500
+  }
+}
